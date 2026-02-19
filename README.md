@@ -18,7 +18,8 @@ Agent Trace is an open specification for tracing AI-generated code. It provides 
 6. [Core Specification](#6-core-specification)
 7. [Extensibility](#7-extensibility)
 8. [Reference Implementation](#8-reference-implementation)
-9. [Appendix](#appendix)
+9. [Known Implementations](#9-known-implementations)
+10. [Appendix](#appendix)
 
 ---
 
@@ -484,6 +485,18 @@ A [reference implementation](https://github.com/cursor/agent-trace/tree/main/ref
 - **`trace-hook.ts`**: Hook integration for automatic trace capture on file changes
 
 The reference is an example for Cursor or Claude Code, but the patterns are applicable to any AI coding agent.
+
+---
+
+## 9. Known Implementations
+
+The following tools implement the agent-trace specification. If you've
+built an implementation, open a PR to add it here.
+
+| Tool | Language | Description | Link |
+| ---- | -------- | ----------- | ---- |
+| agent-trajectories | TypeScript | Captures the complete narrative of AI agent work — decisions, chapters, retrospectives — and generates `.trace.json` files automatically on task completion. Implements agent-trace for line-level code attribution as part of a broader agent memory stack. | [github.com/AgentWorkforce/trajectories](https://github.com/AgentWorkforce/trajectories) |
+
 
 ---
 
